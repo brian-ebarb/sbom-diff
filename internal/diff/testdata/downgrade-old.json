@@ -1,0 +1,15 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "down-old",
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-Package-x",
+      "name": "pkg-x",
+      "versionInfo": "2.5.0",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT"
+    }
+  ]
+}

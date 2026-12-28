@@ -1,0 +1,3 @@
+sbom-diff
+/dist
+*.test
